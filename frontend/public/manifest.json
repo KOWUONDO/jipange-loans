@@ -1,0 +1,10 @@
+
+{
+  "short_name": "Jipange",
+  "name": "Jipange Loans",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a74da",
+  "icons": []
+}
